@@ -1,5 +1,7 @@
 #Analyze a Simple Sales Dataset to find: total sales, best-selling product, and create a basic report
 import pandas as pd
+import utils.transport
+import utils.session
 df = pd.read_csv("sales_data.csv")
 print("---- BASIC INFO ----")
 print("Shape:", df.shape)
